@@ -1,5 +1,9 @@
 # <img src="images/gunslol.png" width="32" height="32" align="absmiddle"> guns.lol Username Checker
 
+<p align="left">
+  <img src="images/image.png" alt="Checker Preview">
+</p>
+
 ![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Engine-Selenium-orange?logo=selenium&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
@@ -56,12 +60,6 @@ python gunslol.py
 5. **Filter Premium?** — Auto-skip names free users can't claim.
 6. **Save to unclaimed.txt?** — Log hits to a file.
 7. **Discord webhook?** — Real-time alerts via Discord.
-
-## 📷 Preview
-
-<p align="left">
-  <img src="images/image.png" alt="Checker Preview">
-</p>
 
 ## 🙏 Acknowledgements
   - [@noivan0](https://github.com/noivan0) — Thanks for the filtering feature contributions and readme shield badges suggestion.
