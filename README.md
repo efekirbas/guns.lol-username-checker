@@ -1,12 +1,12 @@
 # <img src="images/gunslol.png" width="32" height="32" align="absmiddle"> guns.lol Username Checker
 
-<p align="left">
-  <img src="images/image.png" alt="Checker Preview">
-</p>
-
 ![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Engine-Selenium-orange?logo=selenium&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+
+<p align="left">
+  <img src="images/image.png" alt="Checker Preview">
+</p>
 
 A powerful, high-accuracy CLI tool to check for available usernames on guns.lol using Selenium with advanced detection logic.
 
